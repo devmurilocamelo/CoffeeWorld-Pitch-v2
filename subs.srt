@@ -1,0 +1,47 @@
+1
+00:00:02,000 --> 00:00:07,000
+COFFEEWORLD
+
+2
+00:00:08,000 --> 00:00:12,000
+O melhor café do mundo está aqui
+
+3
+00:00:16,000 --> 00:00:21,000
+Dos melhores grãos do mundo
+
+4
+00:00:24,000 --> 00:00:28,000
+Selecionados com cuidado
+
+5
+00:00:31,000 --> 00:00:36,000
+Preparados com maestria artesanal
+
+6
+00:00:38,000 --> 00:00:42,000
+Cada xícara, uma obra de arte
+
+7
+00:00:46,000 --> 00:00:51,000
+Sabores que surpreendem
+
+8
+00:00:53,000 --> 00:00:57,000
+Para todos os gostos
+
+9
+00:01:01,000 --> 00:01:06,000
+Peça de onde estiver
+
+10
+00:01:08,000 --> 00:01:12,000
+Tecnologia e tradição
+
+11
+00:01:16,000 --> 00:01:21,000
+Feito aqui.
+
+12
+00:01:20,000 --> 00:01:26,000
+Apreciado pelo mundo inteiro.

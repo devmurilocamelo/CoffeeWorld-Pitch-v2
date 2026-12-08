@@ -1,0 +1,14 @@
+[
+  {"id":"V01","t":2,"text":"CoffeeWorld","voice":"pt-BR-FranciscaNeural","rate":"-10%"},
+  {"id":"V02","t":8,"text":"O melhor café do mundo está aqui","voice":"pt-BR-FranciscaNeural","rate":"-5%"},
+  {"id":"V03","t":16,"text":"Dos melhores grãos do mundo","voice":"pt-BR-FranciscaNeural","rate":"-5%"},
+  {"id":"V04","t":24,"text":"Selecionados com cuidado, um a um","voice":"pt-BR-FranciscaNeural","rate":"-5%"},
+  {"id":"V05","t":31,"text":"Preparados com maestria artesanal","voice":"pt-BR-FranciscaNeural","rate":"-5%"},
+  {"id":"V06","t":38,"text":"Cada xícara, uma verdadeira obra de arte","voice":"pt-BR-FranciscaNeural","rate":"-5%"},
+  {"id":"V07","t":46,"text":"Sabores que surpreendem a cada visita","voice":"pt-BR-FranciscaNeural","rate":"-5%"},
+  {"id":"V08","t":53,"text":"Para todos os gostos, todas as ocasiões","voice":"pt-BR-FranciscaNeural","rate":"-5%"},
+  {"id":"V09","t":61,"text":"Peça de onde estiver","voice":"pt-BR-FranciscaNeural","rate":"-5%"},
+  {"id":"V10","t":68,"text":"Tecnologia e tradição, na palma da sua mão","voice":"pt-BR-FranciscaNeural","rate":"-5%"},
+  {"id":"V11","t":76,"text":"Feito aqui.","voice":"pt-BR-FranciscaNeural","rate":"-15%"},
+  {"id":"V12","t":80,"text":"Apreciado pelo mundo inteiro.","voice":"pt-BR-FranciscaNeural","rate":"-10%"}
+]

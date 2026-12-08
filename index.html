@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  *{margin:0;padding:0}
+  body{width:1920px;height:1080px;overflow:hidden;background:#0a0808}
+  canvas{position:absolute;top:0;left:0;width:1920px;height:1080px}
+  #textCanvas{z-index:1}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Limelight&family=Poiret+One&family=Josefin+Sans:wght@300;400;600;700&family=Italiana&display=swap" rel="stylesheet">
+<script type="importmap">
+{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}
+</script>
+</head>
+<body>
+<canvas id="scene" width="1920" height="1080"></canvas>
+<canvas id="textCanvas" width="1920" height="1080"></canvas>
+<script type="module" src="/@film/film.js"></script>
+</body>
+</html>
